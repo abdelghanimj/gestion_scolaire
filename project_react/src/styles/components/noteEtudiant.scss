@@ -1,0 +1,109 @@
+$primary-color: #3498db;
+$secondary-color: #2980b9;
+$bg-color: #f4f6f8;
+$text-dark: #333;
+$radius: 10px;
+
+.note-container {
+  margin-left: 250px; // pour la sidebar
+  padding: 2rem;
+  background: $bg-color;
+  min-height: 100vh;
+
+  h2 {
+    text-align: center;
+    color: $primary-color;
+    font-weight: 600;
+    margin-bottom: 2rem;
+  }
+
+  .note-table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: $radius;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+
+    th,
+    td {
+      text-align: center;
+      padding: 1rem;
+      border-bottom: 1px solid #ddd;
+    }
+
+    th {
+      background: $primary-color;
+      color: white;
+      font-weight: 600;
+      text-transform: uppercase;
+    }
+
+    td {
+      color: $text-dark;
+    }
+
+    tr:hover {
+      background: rgba(52, 152, 219, 0.05);
+    }
+
+    .note-val {
+      font-weight: bold;
+      border-radius: 6px;
+      padding: 0.4rem 0.6rem;
+      display: inline-block;
+      width: 70px;
+      text-align: center;
+      color: white;
+
+      &.good {
+        background: #2ecc71;
+      }
+
+      &.medium {
+        background: #f1c40f;
+      }
+
+      &.bad {
+        background: #e74c3c;
+      }
+    }
+  }
+
+  .moyenne-box {
+    margin-top: 2rem;
+    text-align: center;
+
+    h3 {
+      font-size: 1.3rem;
+      color: $secondary-color;
+
+      span {
+        color: #2ecc71;
+        font-weight: bold;
+        background: white;
+        padding: 0.3rem 0.8rem;
+        border-radius: $radius;
+        box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        margin-left: 0.5rem;
+      }
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .note-container {
+    margin-left: 0;
+    padding: 1rem;
+
+    .note-table {
+      font-size: 0.85rem;
+
+      th,
+      td {
+        padding: 0.6rem;
+      }
+    }
+  }
+}

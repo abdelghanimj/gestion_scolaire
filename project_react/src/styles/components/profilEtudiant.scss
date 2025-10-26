@@ -1,0 +1,154 @@
+$primary: #3498db;
+$secondary: #2980b9;
+$light: #f9f9f9;
+$radius: 10px;
+
+.profil-etudiant {
+  margin-left: 250px;
+  padding: 2rem;
+  min-height: 100vh;
+  background: $light;
+  font-family: "Poppins", sans-serif;
+
+  h2 {
+    color: $primary;
+    text-align: center;
+    margin-bottom: 2rem;
+  }
+
+  .profil-card {
+    background: white;
+    max-width: 600px;
+    margin: 0 auto;
+    border-radius: $radius;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 2rem;
+    text-align: center;
+
+    .profil-header {
+      margin-bottom: 2rem;
+
+      .avatar {
+        color: $primary;
+        margin-bottom: 1rem;
+      }
+
+      h3 {
+        margin: 0;
+        color: $secondary;
+      }
+
+      p {
+        color: gray;
+      }
+    }
+
+    .profil-infos {
+      .info-item {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin: 0.8rem 0;
+        color: #333;
+
+        .icon {
+          margin-right: 0.6rem;
+          color: $primary;
+        }
+      }
+
+      .btn-edit {
+        margin-top: 1.5rem;
+        background: $primary;
+        color: white;
+        border: none;
+        padding: 0.7rem 1.2rem;
+        border-radius: $radius;
+        cursor: pointer;
+        font-weight: 500;
+        transition: background 0.3s;
+
+        &:hover {
+          background: darken($primary, 10%);
+        }
+
+        svg {
+          margin-right: 0.4rem;
+        }
+      }
+    }
+
+    .profil-form {
+      text-align: left;
+
+      .form-group {
+        margin-bottom: 1rem;
+
+        label {
+          display: block;
+          color: #444;
+          margin-bottom: 0.3rem;
+          font-weight: 500;
+        }
+
+        input {
+          width: 100%;
+          padding: 0.7rem;
+          border: 1px solid #ccc;
+          border-radius: $radius;
+          transition: border 0.3s;
+
+          &:focus {
+            outline: none;
+            border-color: $primary;
+          }
+        }
+      }
+
+      .btns {
+        display: flex;
+        justify-content: space-between;
+        margin-top: 1rem;
+
+        .btn-save {
+          background: $primary;
+          color: white;
+          border: none;
+          padding: 0.7rem 1.5rem;
+          border-radius: $radius;
+          cursor: pointer;
+          transition: 0.3s;
+
+          &:hover {
+            background: darken($primary, 10%);
+          }
+        }
+
+        .btn-cancel {
+          background: #ccc;
+          color: #333;
+          border: none;
+          padding: 0.7rem 1.5rem;
+          border-radius: $radius;
+          cursor: pointer;
+
+          &:hover {
+            background: #bbb;
+          }
+        }
+      }
+    }
+  }
+}
+
+// Responsive
+@media (max-width: 768px) {
+  .profil-etudiant {
+    margin-left: 0;
+    padding: 1rem;
+
+    .profil-card {
+      padding: 1.5rem;
+    }
+  }
+}
